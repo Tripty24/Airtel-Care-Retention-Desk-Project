@@ -13,12 +13,12 @@ python -m venv .venv
 pip install -r requirements.txt
 
 python generate_data.py           # creates the raw data in data/
-python part_a_ingest.py           # Part A: fetch tickets, write ingest_report.json
-python part_a_clean.py            # Part A: audit, clean, validate
+python PartA_ingest.py           # Part A: fetch tickets, write ingest_report.json
+python PartA_clean.py            # Part A: audit, clean, validate
 python build_db.py                # Part B: build data/care.db and test constraints
 python run_queries.py             # Part B: run the nine queries in queries.sql
-python part_b_reconcile.py        # Part B: compare SQL, pandas and DuckDB
-python part_c_stats.py            # Part C: statistics
+python PartB_reconcile.py        # Part B: compare SQL, pandas and DuckDB
+python PartC_stats.py            # Part C: statistics
 pytest -q tests/test_charts.py > outputs/pytest_charts.txt   # Part C: chart tests
 python part_d_model.py            # Part D: churn model
 python part_e_extract.py          # Part E: ticket extraction
